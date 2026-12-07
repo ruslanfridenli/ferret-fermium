@@ -65,3 +65,4 @@
 - patch 64 — ferret fermium — token vitals
 - patch 65 — ferret fermium — token vitals
 - patch 66 — ferret fermium — token vitals
+- patch 67 — ferret fermium — token vitals
