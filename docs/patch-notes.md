@@ -1,3 +1,4 @@
 # patch notes
 - patch 1 — ferret fermium — token vitals
 - patch 2 — ferret fermium — token vitals
+- patch 3 — ferret fermium — token vitals
