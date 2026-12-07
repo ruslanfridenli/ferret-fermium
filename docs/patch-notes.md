@@ -35,3 +35,4 @@
 - patch 34 — ferret fermium — token vitals
 - patch 35 — ferret fermium — token vitals
 - patch 36 — ferret fermium — token vitals
+- patch 37 — ferret fermium — token vitals
