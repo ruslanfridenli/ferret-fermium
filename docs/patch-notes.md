@@ -6,3 +6,4 @@
 - patch 5 — ferret fermium — token vitals
 - patch 6 — ferret fermium — token vitals
 - patch 7 — ferret fermium — token vitals
+- patch 8 — ferret fermium — token vitals
