@@ -70,3 +70,4 @@
 - patch 69 — ferret fermium — token vitals
 - patch 70 — ferret fermium — token vitals
 - patch 71 — ferret fermium — token vitals
+- patch 77 — ferret fermium — token vitals
