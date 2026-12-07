@@ -45,3 +45,4 @@
 - patch 44 — ferret fermium — token vitals
 - patch 45 — ferret fermium — token vitals
 - patch 46 — ferret fermium — token vitals
+- patch 47 — ferret fermium — token vitals
